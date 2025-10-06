@@ -32,7 +32,5 @@
             android:exported="false"
             android:foregroundServiceType="microphone" />
 
-        <activity android:name=".RecordingsActivity" />
-
     </application>
 </manifest>
