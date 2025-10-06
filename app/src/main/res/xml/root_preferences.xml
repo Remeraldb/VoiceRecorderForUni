@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <EditTextPreference
+        android:key="pref_max_duration_min"
+        android:title="Макс. тривалість запису (хв)"
+        android:defaultValue="60"
+        app:useSimpleSummaryProvider="true"
+        android:dialogTitle="Введіть тривалість у хвилинах"/>
+
+    <Preference
+        android:key="pref_output_dir"
+        android:title="Папка збереження (SAF)"
+        android:summary="Натисніть для вибору папки"/>
+
+</PreferenceScreen>
